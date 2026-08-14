@@ -1,0 +1,21 @@
+# Dependencies
+mobile/node_modules/
+firmware/.pio/
+
+# Build
+mobile/android/app/build/
+mobile/android/build/
+mobile/ios/build/
+mobile/ios/Pods/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+
+# Env
+.env
+.env.*

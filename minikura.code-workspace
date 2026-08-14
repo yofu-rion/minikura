@@ -1,0 +1,26 @@
+{
+    "folders": [
+        {
+            "name": "firmware (PlatformIO)",
+            "path": "firmware"
+        },
+        {
+            "name": "mobile (React Native)",
+            "path": "mobile"
+        },
+        {
+            "name": "minikura (root)",
+            "path": "."
+        }
+    ],
+    "settings": {
+        "platformio-ide.activateOnlyOnPlatformIOProject": false,
+        "typescript.tsdk": "mobile/node_modules/typescript/lib"
+    },
+    "extensions": {
+        "recommendations": [
+            "platformio.platformio-ide",
+            "ms-vscode.cpptools"
+        ]
+    }
+}
